@@ -1,7 +1,7 @@
 | Tool | Environment variable | Notes
 |:-----|:---------------------|:-----
 | cargo | `CARGO_TERM_COLOR` | <https://doc.rust-lang.org/cargo/reference/config.html#termcolor>
-| dprint | - | Colorizes some way internally, or maybe there is no scenario where color would be _off_ (as of 0.51.1)?
+| dprint | - | Colorizes based on something internally, or maybe there is no scenario where color would be _off_ (as of 0.51.1)?
 | grep | - | No environment variable available (`GREP_COLORS` sets _which_ colors, but that's not enough)
 | mise | `CLICOLOR_FORCE` | <https://mise.jdx.dev/faq.html#how-do-i-disable-force-cli-color-output>
 | pre-commit | `PRE_COMMIT_COLOR` | <https://pre-commit.com/#command-line-interface>
@@ -10,5 +10,5 @@
 | rumdl | `CLICOLOR_FORCE` | Through <https://crates.io/crates/colored>
 | rustfmt | - | No environment variable available
 | rustup | `RUSTUP_TERM_COLOR` | <https://rust-lang.github.io/rustup/environment-variables.html#environment-variables>
-| shellcheck | No environment variable available, related issue/PR <https://github.com/koalaman/shellcheck/pull/2352>
+| shellcheck | - | No environment variable available, related issue/PR <https://github.com/koalaman/shellcheck/pull/2352>
 | shfmt | `FORCE_COLOR`
