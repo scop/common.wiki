@@ -2,7 +2,7 @@ Checking which env var affects a tool can be a bit of a chore.
 One can always run some GitHub actions with various environment variables
 set or not to see their effect, and better to eventually do that to make sure.
 But at least on Linux, locally using `nohup env FOO=BAR tool ...`
-followed by `cat nohup.nout` seems to work reasonably well.
+followed by `cat nohup.out` seems to work reasonably well.
 
 | Tool | Environment variable | Notes
 |:-----|:---------------------|:-----
