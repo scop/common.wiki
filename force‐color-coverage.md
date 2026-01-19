@@ -1,5 +1,3 @@
-# force-color action coverage
-
 | Tool | Environment variable | Notes
 |------|----------------------|------
 | cargo | `CARGO_TERM_COLOR` | <https://doc.rust-lang.org/cargo/reference/config.html#termcolor>
