@@ -18,3 +18,4 @@ followed by `cat nohup.nout` seems to work reasonably well.
 | rustup | `RUSTUP_TERM_COLOR` | <https://rust-lang.github.io/rustup/environment-variables.html#environment-variables>
 | shellcheck | - | No environment variable available, related issue/PR <https://github.com/koalaman/shellcheck/pull/2352>
 | shfmt | `FORCE_COLOR`
+| [uv](https://docs.astral.sh/uv/) | `CLICOLOR_FORCE` | Seems as if `FORCE_COLOR` would work too based on reading sources, but as of uv 0.9.24, it does not
