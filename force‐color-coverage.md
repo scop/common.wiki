@@ -1,5 +1,5 @@
 | Tool | Environment variable | Notes
-|------|----------------------|------
+|:-----|:---------------------|:-----
 | cargo | `CARGO_TERM_COLOR` | <https://doc.rust-lang.org/cargo/reference/config.html#termcolor>
 | dprint | - | Colorizes some way internally, or maybe there is no scenario where color would be _off_ (as of 0.51.1)?
 | grep | - | No environment variable available (`GREP_COLORS` sets _which_ colors, but that's not enough)
