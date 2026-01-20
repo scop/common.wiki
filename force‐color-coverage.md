@@ -12,6 +12,7 @@ followed by `cat nohup.out` seems to work reasonably well.
 | [docker build](https://docs.docker.com/build/) | - | `BUILDKIT_PROGRESS=tty` would make colors possible, but modifies the output to non-CI friendly (if it works in the first place) <https://docs.docker.com/build/building/variables/#buildkit_progress>
 | [gh](https://cli.github.com) | `CLICOLOR_FORCE` | <https://cli.github.com/manual/gh_help_environment>
 | [glab](https://docs.gitlab.com/cli/) | `CLICOLOR_FORCE` | Through <https://github.com/charmbracelet/lipgloss> -> <https://github.com/charmbracelet/colorprofile>
+| [gotestsum](https://github.com/gotestyourself/gotestsum) | (many) | Automatically [detects from various CI variables](https://github.com/gotestyourself/gotestsum/blob/06f60b3249917ddd1a04c8e2586116d1a87bc67c/cmd/main.go#L238-L270), does not need help
 | [grep](https://www.gnu.org/software/grep/) | - | No environment variable available (`GREP_COLORS` sets _which_ colors, but that's not enough)
 | [lefthook](https://lefthook.dev)| `CLICOLOR_FORCE` | https://lefthook.dev/usage/envs/CLICOLOR_FORCE.html
 | [mise](https://mise.jdx.dev) | `CLICOLOR_FORCE` | <https://mise.jdx.dev/faq.html#how-do-i-disable-force-cli-color-output>
