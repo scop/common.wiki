@@ -9,6 +9,7 @@ followed by `cat nohup.out` seems to work reasonably well.
 | [apt](https://salsa.debian.org/apt-team/apt) | - | No environment variable available
 | [cargo](https://doc.rust-lang.org/cargo/) | `CARGO_TERM_COLOR` | <https://doc.rust-lang.org/cargo/reference/config.html#termcolor>
 | [dprint](https://dprint.dev) | - | Colorizes based on something internally, or maybe there is no scenario where color would be _off_ (as of 0.51.1)?
+| [glab](https://docs.gitlab.com/cli/) | `CLICOLOR_FORCE` | Through <https://github.com/charmbracelet/lipgloss -> https://github.com/charmbracelet/colorprofile
 | [grep](https://www.gnu.org/software/grep/) | - | No environment variable available (`GREP_COLORS` sets _which_ colors, but that's not enough)
 | [lefthook](https://lefthook.dev)| `CLICOLOR_FORCE` | https://lefthook.dev/usage/envs/CLICOLOR_FORCE.html
 | [mise](https://mise.jdx.dev) | `CLICOLOR_FORCE` | <https://mise.jdx.dev/faq.html#how-do-i-disable-force-cli-color-output>
