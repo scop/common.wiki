@@ -9,6 +9,7 @@ followed by `cat nohup.out` seems to work reasonably well.
 | [cargo](https://doc.rust-lang.org/cargo/) | `CARGO_TERM_COLOR` | <https://doc.rust-lang.org/cargo/reference/config.html#termcolor>
 | [dprint](https://dprint.dev) | - | Colorizes based on something internally, or maybe there is no scenario where color would be _off_ (as of 0.51.1)?
 | [grep](https://www.gnu.org/software/grep/) | - | No environment variable available (`GREP_COLORS` sets _which_ colors, but that's not enough)
+| [lefthook](https://lefthook.dev)| `CLICOLOR_FORCE` | https://lefthook.dev/usage/envs/CLICOLOR_FORCE.html
 | [mise](https://mise.jdx.dev) | `CLICOLOR_FORCE` | <https://mise.jdx.dev/faq.html#how-do-i-disable-force-cli-color-output>
 | [pre-commit](https://pre-commit.com) | `PRE_COMMIT_COLOR` | <https://pre-commit.com/#command-line-interface>
 | [prek](https://github.com/j178/prek) | `CLICOLOR_FORCE` | Through <https://github.com/owo-colors/owo-colors> -> <https://github.com/zkat/supports-color>; seems as if `FORCE_COLOR` would work too based on reading sources, but as of prek 0.2.27, it does not
