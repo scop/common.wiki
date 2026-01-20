@@ -16,6 +16,7 @@ followed by `cat nohup.out` seems to work reasonably well.
 | [mise](https://mise.jdx.dev) | `CLICOLOR_FORCE` | <https://mise.jdx.dev/faq.html#how-do-i-disable-force-cli-color-output>
 | [pre-commit](https://pre-commit.com) | `PRE_COMMIT_COLOR` | <https://pre-commit.com/#command-line-interface>
 | [prek](https://github.com/j178/prek) | `CLICOLOR_FORCE` | Through <https://github.com/owo-colors/owo-colors> -> <https://github.com/zkat/supports-color>; seems as if `FORCE_COLOR` would work too based on reading sources, but as of prek 0.2.27, it does not
+| [python](https://python.org) | `FORCE_COLOR` | <https://docs.python.org/3/using/cmdline.html#controlling-color>, various stdlib modules
 | [ripgrep](https://github.com/BurntSushi/ripgrep) | - | No specific environment variable available (`RIPGREP_CONFIG_PATH` could be used, but it's too BFG), uses <https://github.com/BurntSushi/termcolor>, related issue <https://github.com/BurntSushi/termcolor/issues/41>
 | [rumdl](https://github.com/rvben/rumdl) | `CLICOLOR_FORCE` | Through <https://crates.io/crates/colored>
 | [rustfmt](https://github.com/rust-lang/rustfmt) | - | No environment variable available
