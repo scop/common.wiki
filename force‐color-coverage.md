@@ -19,6 +19,7 @@ followed by `cat nohup.out` seems to work reasonably well.
 | [mypy](https://mypy-lang.org) | `FORCE_COLOR` (,`MYPY_FORCE_COLOR`)
 | [npm](https://docs.npmjs.com/cli/) | `npm_config_color` (,`NPM_CONFIG_COLOR`) | <https://docs.npmjs.com/cli/v11/using-npm/config#environment-variables>
 | [pip](https://github.com/pypa/pip) | `FORCE_COLOR` | Through <https://github.com/Textualize/rich>
+| [pnpm](https://pnpm.io) | `FORCE_COLOR` | Through <https://github.com/chalk/chalk>
 | [pre-commit](https://pre-commit.com) | `PRE_COMMIT_COLOR` | <https://pre-commit.com/#command-line-interface>
 | [prek](https://github.com/j178/prek) | `CLICOLOR_FORCE` | Through <https://github.com/owo-colors/owo-colors> -> <https://github.com/zkat/supports-color>; seems as if `FORCE_COLOR` would work too based on reading sources, but as of prek 0.2.27, it does not
 | [python](https://python.org) | `FORCE_COLOR` | <https://docs.python.org/3/using/cmdline.html#controlling-color>, various stdlib modules
