@@ -17,6 +17,7 @@ followed by `cat nohup.out` seems to work reasonably well.
 | [lefthook](https://lefthook.dev)| `CLICOLOR_FORCE` | https://lefthook.dev/usage/envs/CLICOLOR_FORCE.html
 | [mise](https://mise.jdx.dev) | `CLICOLOR_FORCE` | <https://mise.jdx.dev/faq.html#how-do-i-disable-force-cli-color-output>
 | [mypy](https://mypy-lang.org) | `FORCE_COLOR` (,`MYPY_FORCE_COLOR`)
+| [npm](https://docs.npmjs.com/cli/) | `npm_config_color` (,`NPM_CONFIG_COLOR`) | <https://docs.npmjs.com/cli/v11/using-npm/config#environment-variables>
 | [pip](https://github.com/pypa/pip) | `FORCE_COLOR` | Through <https://github.com/Textualize/rich>
 | [pre-commit](https://pre-commit.com) | `PRE_COMMIT_COLOR` | <https://pre-commit.com/#command-line-interface>
 | [prek](https://github.com/j178/prek) | `CLICOLOR_FORCE` | Through <https://github.com/owo-colors/owo-colors> -> <https://github.com/zkat/supports-color>; seems as if `FORCE_COLOR` would work too based on reading sources, but as of prek 0.2.27, it does not
