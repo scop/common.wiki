@@ -21,6 +21,7 @@ See also the libraries/software supporting lists at <https://force-color.org>
 | [lefthook](https://lefthook.dev)| `CLICOLOR_FORCE` | https://lefthook.dev/usage/envs/CLICOLOR_FORCE.html
 | [mise](https://mise.jdx.dev) | `CLICOLOR_FORCE` | <https://mise.jdx.dev/faq.html#how-do-i-disable-force-cli-color-output>
 | [mypy](https://mypy-lang.org) | `FORCE_COLOR` (,`MYPY_FORCE_COLOR`)
+| [nox](https://nox.thea.codes) | `FORCE_COLOR` | <https://nox.thea.codes/en/stable/CHANGELOG.html#id12>
 | [npm](https://docs.npmjs.com/cli/) | `npm_config_color` (,`NPM_CONFIG_COLOR`) | <https://docs.npmjs.com/cli/v11/using-npm/config#environment-variables>
 | [pip](https://github.com/pypa/pip) | `FORCE_COLOR` | Through <https://github.com/Textualize/rich>
 | [pnpm](https://pnpm.io) | `FORCE_COLOR` | Through <https://github.com/chalk/chalk>
