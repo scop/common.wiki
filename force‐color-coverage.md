@@ -26,6 +26,7 @@ See also the libraries/software supporting lists at <https://force-color.org>
 | [pnpm](https://pnpm.io) | `FORCE_COLOR` | Through <https://github.com/chalk/chalk>
 | [pre-commit](https://pre-commit.com) | `PRE_COMMIT_COLOR` | <https://pre-commit.com/#command-line-interface>
 | [prek](https://github.com/j178/prek) | `CLICOLOR_FORCE` | Through <https://github.com/owo-colors/owo-colors> -> <https://github.com/zkat/supports-color>; seems as if `FORCE_COLOR` would work too based on reading sources, but as of prek 0.2.27, it does not
+| [pytest](https://pytest.org) | `FORCE_COLOR` (,`PY_COLORS`) | <https://docs.pytest.org/en/stable/reference/reference.html#envvar-FORCE_COLOR>
 | [python](https://python.org) | `FORCE_COLOR` | <https://docs.python.org/3/using/cmdline.html#controlling-color>, various stdlib modules
 | [ripgrep](https://github.com/BurntSushi/ripgrep) | - | No specific environment variable available (`RIPGREP_CONFIG_PATH` could be used, but it's too BFG), uses <https://github.com/BurntSushi/termcolor>, related issue <https://github.com/BurntSushi/termcolor/issues/41>
 | [rumdl](https://github.com/rvben/rumdl) | `CLICOLOR_FORCE` | Through <https://crates.io/crates/colored>
