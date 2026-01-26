@@ -4,6 +4,8 @@ set or not to see their effect, and better to eventually do that to make sure.
 But at least on Linux, locally using `nohup env FOO=BAR tool ...`
 followed by `cat nohup.out` seems to work reasonably well.
 
+See also the libraries/software supporting lists at <https://force-color.org>
+
 | Tool | Environment variable | Notes
 |:-----|:---------------------|:-----
 | [apt](https://salsa.debian.org/apt-team/apt) | - | No environment variable available
