@@ -18,7 +18,8 @@ See also the libraries/software supporting lists at <https://force-color.org>
 | [glab](https://docs.gitlab.com/cli/) | `CLICOLOR_FORCE` | Through <https://github.com/charmbracelet/lipgloss> -> <https://github.com/charmbracelet/colorprofile>
 | [gotestsum](https://github.com/gotestyourself/gotestsum) | (many) | Automatically [detects from various CI variables](https://github.com/gotestyourself/gotestsum/blob/06f60b3249917ddd1a04c8e2586116d1a87bc67c/cmd/main.go#L238-L270), does not need help
 | [grep](https://www.gnu.org/software/grep/) | - | No environment variable available (`GREP_COLORS` sets _which_ colors, but that's not enough)
-| [lefthook](https://lefthook.dev)| `CLICOLOR_FORCE` | https://lefthook.dev/usage/envs/CLICOLOR_FORCE.html
+| [lefthook](https://lefthook.dev)| `CLICOLOR_FORCE` | <https://lefthook.dev/usage/envs/CLICOLOR_FORCE.html>
+| [mago](https://mago.carthage.software) | `FORCE_COLOR` | To appear in > 1.3.0, <https://github.com/carthage-software/mago/commit/c66a9ec520a26bf1f3e02de087ee0c8ee6d9b3bf>
 | [mise](https://mise.jdx.dev) | `CLICOLOR_FORCE` | <https://mise.jdx.dev/faq.html#how-do-i-disable-force-cli-color-output>
 | [mypy](https://mypy-lang.org) | `FORCE_COLOR` (,`MYPY_FORCE_COLOR`)
 | [nox](https://nox.thea.codes) | `FORCE_COLOR` | <https://nox.thea.codes/en/stable/CHANGELOG.html#id12>
