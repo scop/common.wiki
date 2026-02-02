@@ -12,6 +12,7 @@ See also the libraries/software supporting lists at <https://force-color.org>
 | [black](https://black.readthedocs.io) | - | No environment variable available
 | [cargo](https://doc.rust-lang.org/cargo/) | `CARGO_TERM_COLOR` | <https://doc.rust-lang.org/cargo/reference/config.html#termcolor>
 | [committed](https://github.com/crate-ci/committed) | `CLICOLOR_FORCE` | Through some dependency
+| [composer](https://getcomposer.org) | - | No environment variable available
 | [dprint](https://dprint.dev) | - | Colorizes based on something internally, or maybe there is no scenario where color would be _off_ (as of 0.51.1)?
 | [docker build](https://docs.docker.com/build/) | - | `BUILDKIT_PROGRESS=tty` would make colors possible, but modifies the output to non-CI friendly (if it works in the first place) <https://docs.docker.com/build/building/variables/#buildkit_progress>
 | [gh](https://cli.github.com) | `CLICOLOR_FORCE` | <https://cli.github.com/manual/gh_help_environment>
@@ -25,6 +26,8 @@ See also the libraries/software supporting lists at <https://force-color.org>
 | [mypy](https://mypy-lang.org) | `FORCE_COLOR` (,`MYPY_FORCE_COLOR`)
 | [nox](https://nox.thea.codes) | `FORCE_COLOR` | <https://nox.thea.codes/en/stable/CHANGELOG.html#id12>
 | [npm](https://docs.npmjs.com/cli/) | `npm_config_color` (,`NPM_CONFIG_COLOR`) | <https://docs.npmjs.com/cli/v11/using-npm/config#environment-variables>
+| [phpcbf](https://github.com/PHPCSStandards/PHP_CodeSniffer/) | - | No environment variable available
+| [phpcs](https://github.com/PHPCSStandards/PHP_CodeSniffer/) | - | No environment variable available
 | [pip](https://github.com/pypa/pip) | `FORCE_COLOR` | Through <https://github.com/Textualize/rich>
 | [pnpm](https://pnpm.io) | `FORCE_COLOR` | Through <https://github.com/chalk/chalk>
 | [pre-commit](https://pre-commit.com) | `PRE_COMMIT_COLOR` | <https://pre-commit.com/#command-line-interface>
