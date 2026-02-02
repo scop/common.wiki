@@ -9,6 +9,7 @@ See also the libraries/software supporting lists at <https://force-color.org>
 | Tool | Environment variable | Notes
 |:-----|:---------------------|:-----
 | [apt](https://salsa.debian.org/apt-team/apt) | - | No environment variable available
+| [black](https://black.readthedocs.io) | - | No environment variable available
 | [cargo](https://doc.rust-lang.org/cargo/) | `CARGO_TERM_COLOR` | <https://doc.rust-lang.org/cargo/reference/config.html#termcolor>
 | [committed](https://github.com/crate-ci/committed) | `CLICOLOR_FORCE` | Through some dependency
 | [dprint](https://dprint.dev) | - | Colorizes based on something internally, or maybe there is no scenario where color would be _off_ (as of 0.51.1)?
