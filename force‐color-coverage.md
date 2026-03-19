@@ -9,6 +9,7 @@ See also the libraries/software supporting lists at <https://force-color.org>
 | Tool | Environment variable | Notes
 |:-----|:---------------------|:-----
 | [apt](https://salsa.debian.org/apt-team/apt) | - | No environment variable available
+| [aqua](https://aquaproj.github.io) | - (,`AQUA_LOG_COLOR`) | <https://aquaproj.github.io/docs/reference/config/log-color/>, but enabled by default through <https://github.com/lmittmann/tint#automatically-enable-colors>
 | [black](https://black.readthedocs.io) | - | No environment variable available
 | [cargo](https://doc.rust-lang.org/cargo/) | `CARGO_TERM_COLOR` | <https://doc.rust-lang.org/cargo/reference/config.html#termcolor>
 | [committed](https://github.com/crate-ci/committed) | `CLICOLOR_FORCE` | Through some dependency
